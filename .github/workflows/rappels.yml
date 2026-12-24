@@ -1,0 +1,38 @@
+name: Rappels
+on:
+  workflow_dispatch:
+  schedule:
+    # Heures UTC, lancées en avance : le script attend l'heure exacte de Paris.
+    - cron: '43 6 * * *'
+    - cron: '43 5 * * *'
+    - cron: '43 11 * * *'
+    - cron: '43 10 * * *'
+    - cron: '43 16 * * *'
+    - cron: '43 15 * * *'
+    - cron: '23 19 * * *'
+    - cron: '23 18 * * *'
+    - cron: '13 20 * * *'
+    - cron: '13 19 * * *'
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: ${{ contains(fromJSON('["23 19 * * *","23 18 * * *","13 20 * * *","13 19 * * *"]'), github.event.schedule) && 'soiree' || github.run_id }}
+jobs:
+  envoi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --no-save --prefix .github web-push@3.6.7
+      - run: node .github/envoi.mjs
+        env:
+          BUJO_PUSH: ${{ secrets.BUJO_PUSH }}
+          CRON: ${{ github.event.schedule }}
+          MANUEL: ${{ github.event_name == 'workflow_dispatch' }}
+      # GitHub suspend les tâches planifiées d'un dépôt inactif depuis 60 jours : on la réactive à chaque passage.
+      - if: always()
+        continue-on-error: true
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/rappels.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}
