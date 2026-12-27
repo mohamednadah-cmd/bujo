@@ -3,7 +3,7 @@ name: Veille
 on:
   workflow_dispatch:
   push:
-    paths: ['.github/veille.mjs', '.github/essai-flux.mjs']
+    paths: ['.github/veille.mjs']
   schedule:
     - cron: '37 22 * * 0-4'
     - cron: '7 1 * * 1-5'
@@ -17,7 +17,6 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - run: node .github/essai-flux.mjs
       - run: node .github/veille.mjs
       - run: |
           if git diff --quiet -- veille.json && [ -n "$(git ls-files veille.json)" ]; then exit 0; fi
