@@ -1,38 +1,38 @@
+# Lance les rappels. « Run workflow » envoie une notification d'essai puis démarre l'horloge.
 name: Rappels
 on:
   workflow_dispatch:
   schedule:
-    # Heures UTC, lancées en avance : le script attend l'heure exacte de Paris.
-    - cron: '43 6 * * *'
-    - cron: '43 5 * * *'
-    - cron: '43 11 * * *'
-    - cron: '43 10 * * *'
-    - cron: '43 16 * * *'
-    - cron: '43 15 * * *'
-    - cron: '23 19 * * *'
-    - cron: '23 18 * * *'
-    - cron: '13 20 * * *'
-    - cron: '13 19 * * *'
+    # GitHub déclenche ces horaires avec des heures de retard : ils ne servent qu'à relancer l'horloge si elle s'est arrêtée.
+    - cron: '11 23 * * *'
+    - cron: '41 1 * * *'
+    - cron: '11 4 * * *'
+    - cron: '41 8 * * *'
+    - cron: '11 13 * * *'
 permissions:
   contents: read
   actions: write
-concurrency:
-  group: ${{ contains(fromJSON('["23 19 * * *","23 18 * * *","13 20 * * *","13 19 * * *"]'), github.event.schedule) && 'soiree' || github.run_id }}
 jobs:
-  envoi:
+  depart:
     runs-on: ubuntu-latest
-    timeout-minutes: 330
+    timeout-minutes: 10
+    env:
+      BUJO_PUSH: ${{ secrets.BUJO_PUSH }}
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
-      - run: npm install --no-save --prefix .github web-push@3.6.7
-      - run: node .github/envoi.mjs
-        env:
-          BUJO_PUSH: ${{ secrets.BUJO_PUSH }}
-          CRON: ${{ github.event.schedule }}
-          MANUEL: ${{ github.event_name == 'workflow_dispatch' }}
-      # GitHub suspend les tâches planifiées d'un dépôt inactif depuis 60 jours : on la réactive à chaque passage.
+      - if: github.event_name == 'workflow_dispatch' && env.BUJO_PUSH != ''
+        run: |
+          npm install --no-save --prefix .github web-push@3.6.7
+          node .github/envoi.mjs essai
+      - name: Démarrer l'horloge si elle ne tourne pas
+        run: |
+          if [ -z "$BUJO_PUSH" ]; then echo "Secret BUJO_PUSH absent : rien à démarrer."; exit 0; fi
+          actifs=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/relais.yml/runs?per_page=5" --jq '[.workflow_runs[]|select(.status!="completed")]|length')
+          if [ "$actifs" = "0" ]; then gh workflow run relais.yml -R "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME"; echo "Horloge démarrée."; else echo "Horloge déjà en marche."; fi
+      # GitHub suspend les tâches planifiées d'un dépôt inactif depuis 60 jours.
       - if: always()
         continue-on-error: true
-        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/rappels.yml/enable"
-        env:
-          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/rappels.yml/enable"
+          gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/veille.yml/enable"

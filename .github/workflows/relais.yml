@@ -1,0 +1,26 @@
+# Horloge : chaque relais envoie à l'heure exacte puis lance le suivant.
+# L'environnement « pause » (Wait timer : 30 minutes) fait patienter sans occuper de machine.
+name: Relais
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: relais
+jobs:
+  relais:
+    runs-on: ubuntu-latest
+    environment: pause
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --no-save --prefix .github web-push@3.6.7 || (sleep 60; npm install --no-save --prefix .github web-push@3.6.7)
+      - id: envoi
+        run: CREE=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .created_at) node .github/envoi.mjs relais
+        env:
+          BUJO_PUSH: ${{ secrets.BUJO_PUSH }}
+      - if: steps.envoi.outputs.suite == 'oui'
+        run: gh workflow run relais.yml -R "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME"

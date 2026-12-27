@@ -1,54 +1,40 @@
-// Envoie le signal de notification au téléphone. Le texte affiché est composé sur le téléphone (sw.js).
-import webpush from 'web-push';
+// Horloge des notifications. Le texte affiché est composé sur le téléphone (sw.js) : ici, on n'envoie qu'un signal.
+import { appendFileSync } from 'fs';
 
-// Horaires en heure de Paris. [décalage UTC attendu, rendez-vous]. Chaque horaire existe en version hiver (+1) et été (+2).
-const NUIT = ['21:00', '22:00', '23:00', '23:30', '23:50'];
-const PLAN = {
-  '43 6 * * *': [1, ['08:00']],   '43 5 * * *': [2, ['08:00']],
-  '43 11 * * *': [1, ['13:00']],  '43 10 * * *': [2, ['13:00']],
-  '43 16 * * *': [1, ['18:00']],  '43 15 * * *': [2, ['18:00']],
-  '23 19 * * *': [1, NUIT],       '23 18 * * *': [2, NUIT],
-  '13 20 * * *': [1, NUIT],       '13 19 * * *': [2, NUIT], // secours si le premier passage du soir est sauté
-};
-export function paris(d) {
-  const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' }).formatToParts(d).map(x => [x.type, x.value]));
-  const mur = Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute, p.second);
-  return { decalage: Math.round((mur - d) / 36e5), sec: +p.hour * 3600 + +p.minute * 60 + +p.second };
+const HEURES = ['08:00', '13:00', '18:00', '21:00', '22:00', '23:00', '23:30', '23:50']; // heure de Paris
+const MIN = 60e3;
+const parts = d => Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' }).formatToParts(d).map(x => [x.type, x.value]));
+const decal = d => { const p = parts(d); return Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute, p.second) - Math.floor(d / 1000) * 1000; };
+/** Prochains envois après l'instant t (en millisecondes), changement d'heure compris. */
+export function prochains(t) {
+  const p = parts(new Date(t)), L = [];
+  for (const j of [0, 1]) for (const h of HEURES) { const [a, b] = h.split(':').map(Number), mur = Date.UTC(p.year, p.month - 1, +p.day + j, a, b); let u = mur - decal(new Date(mur)); u = mur - decal(new Date(u)); L.push(u); }
+  return L.filter(x => x > t);
 }
-// Renvoie les attentes en secondes avant chaque envoi.
-export function attentes(cron, d) {
-  const plan = PLAN[cron], p = paris(d);
-  if (!plan || plan[0] !== p.decalage) return [];
-  const delais = plan[1].map(h => { const [a, b] = h.split(':'); return a * 3600 + b * 60 - p.sec; });
-  const avenir = delais.filter(x => x >= 0), rates = delais.filter(x => x < 0);
-  if (plan[1].length === 1) return avenir.length ? avenir : rates[0] > -2.5 * 3600 ? [0] : [];
-  // Soirée : en cas de démarrage tardif, un rattrapage immédiat, sauf si le suivant est proche.
-  return rates.length && avenir.length && avenir[0] > 600 ? [0, ...avenir] : avenir;
-}
+/** Avec le minuteur (environnement « pause »), chaque relais ne reste éveillé que s'il y a un envoi dans les 40 minutes. Sans lui, il patiente de jour et s'arrête la nuit. */
+export const horizon = minuteur => (minuteur ? 40 : 330) * MIN;
 
+const sortie = (k, v) => process.env.GITHUB_OUTPUT && appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`);
 async function envoyer(test) {
-  let ko = 0;
-  for (const code of (process.env.BUJO_PUSH || '').trim().split(/\s+/).filter(Boolean)) {
-    let c;
-    try { c = JSON.parse(Buffer.from(code, 'base64').toString()); } catch { console.error('Le code BUJO_PUSH est incomplet : copie-le de nouveau depuis Bujo.'); ko++; continue; }
-    try {
-      await webpush.sendNotification(c.s, JSON.stringify({ test }), { TTL: 1200, urgency: 'high', vapidDetails: { subject: 'https://github.com/' + (process.env.GITHUB_REPOSITORY || ''), publicKey: c.p, privateKey: c.k } });
-      console.log('Notification envoyée');
-    } catch (e) { ko++; console.error('Refus du service de notification :', e.statusCode || e.code, [404, 410].includes(e.statusCode) ? "L'abonnement a expiré : réactive les notifications dans Bujo et remplace le secret." : ''); }
+  const { default: webpush } = await import('web-push'); let ko = 0, morts = 0; const codes = (process.env.BUJO_PUSH || '').trim().split(/\s+/).filter(Boolean);
+  for (const code of codes) {
+    let c; try { c = JSON.parse(Buffer.from(code, 'base64').toString()); } catch { console.error('Le code BUJO_PUSH est incomplet : copie-le de nouveau depuis Bujo.'); ko++; continue; }
+    try { await webpush.sendNotification(c.s, JSON.stringify({ test }), { TTL: 1500, urgency: 'high', vapidDetails: { subject: 'https://github.com/' + (process.env.GITHUB_REPOSITORY || ''), publicKey: c.p, privateKey: c.k } }); console.log(new Date().toISOString(), 'notification envoyée'); }
+    catch (e) { ko++; if ([404, 410].includes(e.statusCode)) morts++; console.error('Refus du service de notification :', e.statusCode || e.code, [404, 410].includes(e.statusCode) ? "L'abonnement a expiré : réactive les notifications dans Bujo et remplace le secret." : ''); }
   }
+  if (morts && morts === codes.length) { sortie('suite', 'non'); console.error('Plus aucun téléphone abonné : l\'horloge s\'arrête.'); process.exit(1); }
   return ko;
 }
 
 if (process.argv[1]?.endsWith('envoi.mjs')) {
-  if (!process.env.BUJO_PUSH) { console.log("Secret BUJO_PUSH absent : rien à envoyer."); process.exit(0); }
-  let ko = 0;
-  if (process.env.MANUEL === 'true') ko = await envoyer(true);
-  else {
-    const t0 = Date.now();
-    for (const s of attentes(process.env.CRON, new Date())) {
-      await new Promise(r => setTimeout(r, Math.max(0, t0 + s * 1000 - Date.now())));
-      ko += await envoyer(false);
-    }
+  if (!process.env.BUJO_PUSH) { console.log('Secret BUJO_PUSH absent : rien à envoyer.'); sortie('suite', 'non'); process.exit(0); }
+  if (process.argv[2] === 'essai') process.exit(await envoyer(true) ? 1 : 0);
+  const t0 = Date.now(), minuteur = t0 - Date.parse(process.env.CREE || new Date(t0).toISOString()) > 20 * MIN, h = horizon(minuteur), fin = t0 + 335 * MIN; let suite = minuteur;
+  console.log(minuteur ? 'Minuteur actif' : 'Minuteur absent : attente dans le relais');
+  for (;;) {
+    const n = prochains(Date.now())[0], att = n - Date.now(); if (att > h || n > fin) { suite ||= att < 9 * 60 * MIN && n <= fin + 330 * MIN && att <= 330 * MIN; break; }
+    console.log('Prochain envoi', new Date(n).toISOString()); await new Promise(r => setTimeout(r, att)); await envoyer(false); suite = true;
+    if (!minuteur && prochains(Date.now())[0] - Date.now() > 330 * MIN) { suite = false; break; } // la nuit
   }
-  process.exit(ko ? 1 : 0);
+  sortie('suite', suite ? 'oui' : 'non');
 }
