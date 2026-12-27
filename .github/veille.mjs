@@ -25,7 +25,7 @@ for (const [t, L, j] of RUB) {
 }
 // Marchés ouverts de la coopération française, publiés au Journal officiel de l'Union européenne (TED)
 try {
-  const l = [], auj = new Date().toISOString().slice(0, 10);
+  const l = [], auj = new Date(Date.now() + 3 * 864e5).toISOString().slice(0, 10); // trois jours au moins pour répondre
   for (const [b, s] of [['Agence française de développement', 'AFD'], ['Expertise France', 'Expertise France']]) {
     const r = await fetch('https://api.ted.europa.eu/v3/notices/search', { method: 'POST', headers: { 'content-type': 'application/json' }, signal: AbortSignal.timeout(30000), body: JSON.stringify({ query: `buyer-name ~ "${b}" SORT BY publication-date DESC`, fields: ['publication-number', 'notice-title', 'deadline-receipt-tender-date-lot', 'notice-type'], limit: 40, page: 1 }) });
     if (!r.ok) throw new Error('TED ' + r.status);

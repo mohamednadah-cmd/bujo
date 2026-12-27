@@ -74,8 +74,8 @@ function ligne(it, d, c = '') {
 const nav = (a, b, fin, td) => `<div class="nv">${td ? `<button class="td" data-td>${td}</button>` : ''}<button data-mv="-1" aria-label="${a}">${ico('g')}</button><button data-mv="1" aria-label="${b}" ${fin ? 'disabled' : ''}>${ico('d')}</button></div>`;
 const sombre = () => document.documentElement.dataset.theme === 'dark' || (!document.documentElement.dataset.theme && matchMedia('(prefers-color-scheme:dark)').matches);
 function head() {
-  const t = T(), d = ui.d; let h;
-  if (ui.tab === 'jour') { const j = journee(S, d), ph = sombre() ? 'nuit' : d === t ? phase(new Date().getHours()) : 'jour'; h = `<div class="hero ${ph === 'nuit' ? 'n' : ''}">${scene(j.r || 0, ph, j.n ? `Ascension du jour : ${j.k} étapes sur ${j.n}` : 'Paysage du jour')}<div class="hd"><div><p>${cap(fmt(d, { weekday: 'long' }))}</p><h1>${fmt(d, { day: 'numeric', month: 'long' })}</h1></div>${nav('Jour précédent', 'Jour suivant', d >= t, d === t ? '' : 'Aujourd’hui')}</div></div>`; }
+  const t = T(), d = ui.d; let h, fond = '';
+  if (ui.tab === 'jour') { const j = journee(S, d), ph = sombre() ? 'nuit' : d === t ? phase(new Date().getHours()) : 'jour'; fond = { matin: '#ffd2bf', jour: '#a8dcff', soir: '#b9a6ec', nuit: '#1c2650' }[ph]; h = `<div class="hero ${ph === 'nuit' ? 'n' : ''}">${scene(j.r || 0, ph, j.n ? `Ascension du jour : ${j.k} étapes sur ${j.n}` : 'Paysage du jour')}<div class="hd"><div><p>${cap(fmt(d, { weekday: 'long' }))}</p><h1>${fmt(d, { day: 'numeric', month: 'long' })}</h1></div>${nav('Jour précédent', 'Jour suivant', d >= t, d === t ? '' : 'Aujourd’hui')}</div></div>`; }
   else {
     let p, x, n = '';
     if (ui.tab === 'vision') { p = 'Ma vision'; x = VUE[ui.vv].t(ui.vk); n = nav('Période précédente', 'Période suivante', P[ui.vv].mv(ui.vk, -1) > t); }
@@ -83,7 +83,7 @@ function head() {
     else [p, x] = ui.tab === 'infos' ? ['Module IA', 'Infos et résumés'] : ['Bujo', 'Réglages'];
     h = `<div class="wrap bar"><div><p>${p}</p><h1>${x}</h1></div>${n}</div>${crete()}`;
   }
-  $('#top').innerHTML = h;
+  $('#top').innerHTML = h; $('#top').style.background = fond;
 }
 
 /* ---------- Jour ---------- */
@@ -112,7 +112,7 @@ function avis() {
   if (demo) return `<div class="note"><h3>Exemple rempli</h3>Rien n’est enregistré ici.<br><button class="btn" data-demo>Revenir à mes données</button></div>`;
   if (!S.items.length) return `<div class="note"><h3>Bienvenue</h3>Bujo attend tes objectifs. Colle la copie prise dans ta version Claude, ou pars d’un exemple à modifier.<br><button class="btn" data-coller>Coller ma copie</button> <button class="btn l" data-exemple>Partir d’un exemple</button></div>`;
   let o = ''; const w = wd(t) === 6 && h >= 17 ? P.s.a(t) : wd(t) < 3 ? P.s.mv(P.s.a(t), -1) : null;
-  if (w && !S.rev['s|' + w]?.fait && ui.d === t && range(w, add(w, 6)).some(d => S.days[d]?.v)) o += `<div class="note"><h3>Le point de la semaine</h3>${pc(bilan(S, w, add(w, 6), t).r)} de tes engagements tenus. Deux minutes pour comprendre et choisir ton cap.<br><button class="btn" data-rev="${w}">Faire le point</button></div>`;
+  if (w && !S.rev['s|' + w]?.fait && ui.d === t && range(w, add(w, 6)).filter(d => S.days[d]?.v).length > 2) o += `<div class="note"><h3>Le point de la semaine</h3>${pc(bilan(S, w, add(w, 6), t).r)} de tes engagements tenus. Deux minutes pour comprendre et choisir ton cap.<br><button class="btn" data-rev="${w}">Faire le point</button></div>`;
   if (!CLAUDE && !demo && (!S.push || S.push.lost) && !ui.sansPush) o += `<div class="note"><h3>${S.push ? 'Notifications coupées' : 'Rappels pas encore branchés'}</h3>Quelques réglages, une seule fois.<br><button class="btn" data-go="reg">${S.push ? 'Réactiver' : 'Activer les notifications'}</button></div>`;
   return o;
 }
@@ -213,7 +213,7 @@ function vInfos() {
 async function ia(prompt, web, onT) {
   const sys = `Tu es l’assistant de Bujo. Réponds en français, tutoie, va droit au but, phrases courtes, lisible sur téléphone (300 mots au plus). Date du jour : ${fmt(T(), { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}. Cite des faits vérifiables, dis-le quand tu n’es pas sûr. Pas de conseil en investissement personnalisé.\n\n`;
   const s = CLAUDE && self.claude?.use ? await self.claude.use('sample') : null;
-  if (s) { const lim = await s.limits?.().catch(() => null), o = { onText: x => onT?.(x.text), cache: false }; if (web && lim?.webSearch) o.webSearch = true; const r = await s(sys + prompt, o); return { t: r.text, s: r.sources || [] }; }
+  if (s) { const lim = await s.limits?.().catch(() => null), o = { onText: x => onT?.(x.text), cache: false }; let p = sys + prompt; if (web && lim?.webSearch) o.webSearch = true; else if (web) p += '\n\nTu n’as pas accès au web ici : dis-le dans la première phrase, réponds avec ce que tu sais et indique ce qu’il faut vérifier.'; const r = await s(p, o); return { t: r.text, s: r.sources || [] }; }
   if (S.cle) {
     const m = [{ role: 'user', content: prompt }], out = []; let src = [];
     for (let i = 0; i < 4; i++) {
