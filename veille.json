@@ -1,5 +1,180 @@
 [
  {
+  "d": "2026-12-29",
+  "rub": [
+   {
+    "t": "Business et économie",
+    "l": [
+     {
+      "t": "Politique de l'offre : au-delà des controverses, quel bilan peut-on tirer des années Macron ?",
+      "u": "https://www.lesechos.fr/economie-france/conjoncture/politique-de-loffre-au-dela-des-controverses-quel-bilan-peut-on-tirer-des-annees-macron-2269576",
+      "s": "Les Echos"
+     },
+     {
+      "t": "Interdiction du GNL russe : comment la Grèce veut irriguer en gaz américain l'Europe du Sud-Est jusqu'à l'Ukraine",
+      "u": "https://www.lesechos.fr/industrie-services/energie-environnement/interdiction-du-gnl-russe-comment-la-grece-veut-irriguer-en-gaz-americain-leurope-du-sud-est-jusqua-lukraine-2269596",
+      "s": "Les Echos"
+     },
+     {
+      "t": "Édition spéciale du 28 décembre 2026",
+      "u": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-edition-speciale-du-28-decembre-2026_VN-202612280502.html",
+      "s": "BFM Business"
+     },
+     {
+      "t": "Produits africains et fêtes de fin d'année: Sweet Choco, le chocolat de Yaoundé qui séduit jusqu'à la papauté [2/5]",
+      "u": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261228-produits-africains-et-f%C3%AAtes-de-fin-d-ann%C3%A9e-sweet-choco-le-chocolat-de-yaound%C3%A9-qui-s%C3%A9duit-jusqu-%C3%A0-la-papaut%C3%A9-2-5",
+      "s": "RFI"
+     },
+     {
+      "t": "Missionnés par Bercy, quatre économistes devront bientôt proposer des solutions pour redresser les comptes publics",
+      "u": "https://www.lesechos.fr/economie-france/budget-fiscalite/missionnes-par-bercy-quatre-economistes-devront-bientot-proposer-des-solutions-pour-redresser-les-comptes-publics-2269520",
+      "s": "Les Echos"
+     },
+     {
+      "t": "241 millions de tubes par an, 66 recettes et 9 marques… à Compiègne, voyage au coeur de l'usine européenne de dentifrice d'Unilever",
+      "u": "https://www.lesechos.fr/industrie-services/conso-distribution/241-millions-de-tubes-par-an-66-recettes-et-9-marques-a-compiegne-voyage-au-coeur-de-la-seule-usine-europeenne-de-dentifrice-dunilever-2269611",
+      "s": "Les Echos"
+     }
+    ]
+   },
+   {
+    "t": "Argent et marchés",
+    "l": [
+     {
+      "t": "AXA et Thales, le « fighting spirit » de la Saint-Sylvestre",
+      "u": "https://www.lesechos.fr/finance-marches/le-radar-des-marches/axa-et-thales-le-fighting-spirit-de-la-saint-sylvestre-2269626",
+      "s": "Les Echos"
+     },
+     {
+      "t": "Frais bancaires à l’étranger : les banques de réseau affûtent leurs offres",
+      "u": "https://www.lemonde.fr/argent/article/2026/12/28/frais-bancaires-a-l-etranger-les-banques-de-reseau-affutent-leurs-offres_6826027_1657007.html",
+      "s": "Le Monde"
+     },
+     {
+      "t": "2026, l'année où Wall Street a évité le naufrage",
+      "u": "https://www.lesechos.fr/finance-marches/marches-financiers/2026-lannee-ou-wall-street-a-evite-le-naufrage-2269606",
+      "s": "Les Echos"
+     },
+     {
+      "t": "Plan d’épargne-retraite : les parents d’un enfant handicapé vont être autorisés à débloquer leur épargne",
+      "u": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html",
+      "s": "Le Monde"
+     },
+     {
+      "t": "EssilorLuxottica, la vue devant soi",
+      "u": "https://www.lesechos.fr/finance-marches/le-radar-des-marches/essilorluxottica-la-vue-devant-soi-2269615",
+      "s": "Les Echos"
+     },
+     {
+      "t": "ETF : les fonds internationaux éligibles au PEA tiennent leurs promesses",
+      "u": "https://www.lemonde.fr/argent/article/2026/12/26/etf-les-fonds-internationaux-eligibles-au-pea-tiennent-leurs-promesses_6825473_1657007.html",
+      "s": "Le Monde"
+     }
+    ]
+   },
+   {
+    "t": "Patrimoine et immobilier",
+    "l": [
+     {
+      "t": "Assurance-vie : les différentes couches de frais des contrats luxembourgeois",
+      "u": "https://www.lesechos.fr/patrimoine/assurance/assurance-vie-les-differentes-couches-de-frais-des-contrats-luxembourgeois-2269367",
+      "s": "Les Echos"
+     },
+     {
+      "t": "Jamais l'immobilier n'avait connu une chute aussi longue: les prix des logements ont chuté pour la quatrième année consécutive au niveau mondial (en France aussi, sans que cela ne relance les ventes)",
+      "u": "https://www.bfmtv.com/immobilier/jamais-l-immobilier-n-avait-connu-une-chute-aussi-longue-les-prix-des-logements-ont-chute-pour-la-quatrieme-annee-consecutive-au-niveau-mondial-en-france-aussi-sans-que-cela-ne-relance-les-ventes_AV-202612270196.html",
+      "s": "BFM Business"
+     },
+     {
+      "t": "Garder de l’argent liquide à la maison pour anticiper une cyberattaque bancaire.",
+      "u": "https://www.leblogpatrimoine.com/strategie/garder-de-largent-liquide-a-la-maison-pour-anticiper-une-cyberattaque-bancaire.html",
+      "s": "Le Blog Patrimoine"
+     },
+     {
+      "t": "ETF : ces secteurs d'activité qui ont fait le bonheur (et le malheur parfois) des investisseurs",
+      "u": "https://www.lesechos.fr/patrimoine/placement/etf-ces-secteurs-dactivite-qui-ont-fait-le-bonheur-et-le-malheur-parfois-des-investisseurs-2269539",
+      "s": "Les Echos"
+     },
+     {
+      "t": "On ne devient pas riche en gérant son patrimoine !",
+      "u": "https://www.leblogpatrimoine.com/conseil-en-gestion-de-patrimoine/on-ne-devient-pas-riche-en-gerant-son-patrimoine.html",
+      "s": "Le Blog Patrimoine"
+     },
+     {
+      "t": "Donation d'argent : comment bien utiliser la fenêtre de tir fiscale exceptionnelle de 2027 pour vos dons familiaux, même après 80 ans",
+      "u": "https://www.lesechos.fr/patrimoine/impots/donation-dargent-comment-bien-utiliser-la-fenetre-de-tir-fiscale-exceptionnelle-de-2027-pour-vos-dons-familiaux-meme-apres-80-ans-2269485",
+      "s": "Les Echos"
+     }
+    ]
+   },
+   {
+    "t": "Marchés ouverts, coopération internationale",
+    "l": [
+     {
+      "t": "Accord cadre à bon de commande d’Assistance Technique à la Division Eau et Assainissement dans l’instruction et la supervision des projets au Maroc",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/887228-2026",
+      "s": "AFD, réponse avant le 6 janvier"
+     },
+     {
+      "t": "Programme de résilience urbaine en Afrique (multi-pays) ---------- Partie forfaitaire : Appui-conseil à l’instruction d’une demande de financement auprès du …",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/869348-2026",
+      "s": "AFD, réponse avant le 7 janvier"
+     },
+     {
+      "t": "Réalisation d'une étude de préfaisabilité à visée décisionnelle du Parc Agro-Industriel de Zongo (Province du Sud-Ubangi, RDC - Corridor n°6), pour le compte…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/875366-2026",
+      "s": "Expertise France, réponse avant le 8 janvier"
+     },
+     {
+      "t": "Fourniture, installation et mise en service d'un système d'éclairage solaire autonome pour cinq terrains sportifs de proximité pour accueillir et garantir la…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/854458-2026",
+      "s": "Expertise France, réponse avant le 11 janvier"
+     },
+     {
+      "t": "Études d'aménagement d'Akula et de Mongala-Kuma (province du Sud-Ubangi, RDC) dans le cadre du projet corac 5-6 : - Lot 1 : Masterplan de la zone portuaire e…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/850818-2026",
+      "s": "Expertise France, réponse avant le 12 janvier"
+     },
+     {
+      "t": "APPUI A L'ELABORATION DU SCHEMA DIRECTEUR DES SYSTEMES D'INFORMATION (SDSI) DE L'AGENCE MAROCAINE DES MEDICAMENTS ET DES PRODUITS DE SANTE (AMMPS), FONDE SUR…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/894112-2026",
+      "s": "Expertise France, réponse avant le 15 janvier"
+     },
+     {
+      "t": "EVENTS et LOGISTICS SUPPORT SERVICES FOR EXPERTISE FRANCE IN PAPUA NEW GUINEA: - Lot 1: Event venues and meeting facilities; - Lot 2: Catering services; - Lo…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/844236-2026",
+      "s": "Expertise France, réponse avant le 15 janvier"
+     },
+     {
+      "t": "Étude de préfaisabilité d’un système de gestion des déchets urbains (incluant les déchets verts) pour la ville de San Carlos de Bariloche (Province de Río Ne…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/894383-2026",
+      "s": "AFD, réponse avant le 22 janvier"
+     },
+     {
+      "t": "VERIFICATION POUR LA MISE EN OEUVRE DE L'APPROCHE DU FINANCEMENT BASE SUR LA PERFORMANCE DANS LA PROVINCE DE BUJUMBURA , DEPARTEMENTS COMMUNAUX DE NTAHANGWA,…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/893261-2026",
+      "s": "Expertise France, réponse avant le 22 janvier"
+     },
+     {
+      "t": "SUPPLY, DISTRIBUTION AND INSTALLATION OF EQUIPMENT AND MATERIALS TO IMPROVE WORKPLACE TRAINING ENVIRONMENTS FOR APPRENTICE STUDENTS",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/904553-2026",
+      "s": "Expertise France, réponse avant le 25 janvier"
+     },
+     {
+      "t": "Consulting services for the pre-feasibility study of an Ocean Thermal Energy Conversion (OTEC) pilot project in Barbados",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/883094-2026",
+      "s": "Expertise France, réponse avant le 5 février"
+     },
+     {
+      "t": "Consulting services to support Trinidad & Tobago's national grid for major renewable energy integration",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/885872-2026",
+      "s": "Expertise France, réponse avant le 10 février"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "d": "2026-12-28",
   "rub": [
    {
