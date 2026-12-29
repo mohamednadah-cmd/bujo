@@ -6,18 +6,18 @@
     "t": "Business et économie",
     "l": [
      {
-      "t": "Politique de l'offre : au-delà des controverses, quel bilan peut-on tirer des années Macron ?",
-      "u": "https://www.lesechos.fr/economie-france/conjoncture/politique-de-loffre-au-dela-des-controverses-quel-bilan-peut-on-tirer-des-annees-macron-2269576",
+      "t": "« Test entreprises » : ce que l'on sait du conseil de la simplification qui sera mis en place en janvier",
+      "u": "https://www.lesechos.fr/economie-france/social/test-entreprises-ce-que-lon-sait-du-conseil-de-la-simplification-qui-sera-mis-en-place-en-janvier-2269648",
       "s": "Les Echos"
      },
      {
-      "t": "Interdiction du GNL russe : comment la Grèce veut irriguer en gaz américain l'Europe du Sud-Est jusqu'à l'Ukraine",
-      "u": "https://www.lesechos.fr/industrie-services/energie-environnement/interdiction-du-gnl-russe-comment-la-grece-veut-irriguer-en-gaz-americain-leurope-du-sud-est-jusqua-lukraine-2269596",
+      "t": "2026, l'année où les raffineries mal aimées sont devenues les poules aux oeufs d'or des pétroliers",
+      "u": "https://www.lesechos.fr/industrie-services/energie-environnement/2026-lannee-ou-les-raffineries-mal-aimees-sont-devenues-les-poules-aux-oeufs-dor-des-petroliers-2269631",
       "s": "Les Echos"
      },
      {
-      "t": "Édition spéciale du 28 décembre 2026",
-      "u": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-edition-speciale-du-28-decembre-2026_VN-202612280502.html",
+      "t": "Cuba: les entreprises françaises face à l'escalade militaire",
+      "u": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-cuba-les-entreprises-francaises-face-a-l-escalade-militaire_VN-202612290151.html",
       "s": "BFM Business"
      },
      {
@@ -26,13 +26,13 @@
       "s": "RFI"
      },
      {
-      "t": "Missionnés par Bercy, quatre économistes devront bientôt proposer des solutions pour redresser les comptes publics",
-      "u": "https://www.lesechos.fr/economie-france/budget-fiscalite/missionnes-par-bercy-quatre-economistes-devront-bientot-proposer-des-solutions-pour-redresser-les-comptes-publics-2269520",
+      "t": "Les cinq pistes poussées par la France et l'Allemagne pour doper l'innovation en Europe",
+      "u": "https://www.lesechos.fr/economie-france/conjoncture/les-cinq-pistes-poussees-par-la-france-et-lallemagne-pour-doper-linnovation-en-europe-2269636",
       "s": "Les Echos"
      },
      {
-      "t": "241 millions de tubes par an, 66 recettes et 9 marques… à Compiègne, voyage au coeur de l'usine européenne de dentifrice d'Unilever",
-      "u": "https://www.lesechos.fr/industrie-services/conso-distribution/241-millions-de-tubes-par-an-66-recettes-et-9-marques-a-compiegne-voyage-au-coeur-de-la-seule-usine-europeenne-de-dentifrice-dunilever-2269611",
+      "t": "Interdiction du GNL russe : comment la Grèce veut irriguer en gaz américain l'Europe du Sud-Est jusqu'à l'Ukraine",
+      "u": "https://www.lesechos.fr/industrie-services/energie-environnement/interdiction-du-gnl-russe-comment-la-grece-veut-irriguer-en-gaz-americain-leurope-du-sud-est-jusqua-lukraine-2269596",
       "s": "Les Echos"
      }
     ]
@@ -41,8 +41,18 @@
     "t": "Argent et marchés",
     "l": [
      {
-      "t": "AXA et Thales, le « fighting spirit » de la Saint-Sylvestre",
-      "u": "https://www.lesechos.fr/finance-marches/le-radar-des-marches/axa-et-thales-le-fighting-spirit-de-la-saint-sylvestre-2269626",
+      "t": "Qui sont les gagnants et les perdants du CAC 40 en 2026 ?",
+      "u": "https://www.lesechos.fr/finance-marches/marches-financiers/qui-sont-les-gagnants-et-les-perdants-du-cac-40-en-2026-2269637",
+      "s": "Les Echos"
+     },
+     {
+      "t": "ETF : comment investir sans frais de courtage",
+      "u": "https://www.lemonde.fr/argent/article/2026/12/29/etf-comment-investir-sans-frais-de-courtage_6826191_1657007.html",
+      "s": "Le Monde"
+     },
+     {
+      "t": "Bourse : l'Europe termine en fanfare une année compliquée",
+      "u": "https://www.lesechos.fr/finance-marches/marches-financiers/bourse-leurope-termine-en-fanfare-une-annee-compliquee-2269632",
       "s": "Les Echos"
      },
      {
@@ -51,23 +61,13 @@
       "s": "Le Monde"
      },
      {
-      "t": "2026, l'année où Wall Street a évité le naufrage",
-      "u": "https://www.lesechos.fr/finance-marches/marches-financiers/2026-lannee-ou-wall-street-a-evite-le-naufrage-2269606",
+      "t": "AXA et Thales, le « fighting spirit » de la Saint-Sylvestre",
+      "u": "https://www.lesechos.fr/finance-marches/le-radar-des-marches/axa-et-thales-le-fighting-spirit-de-la-saint-sylvestre-2269626",
       "s": "Les Echos"
      },
      {
       "t": "Plan d’épargne-retraite : les parents d’un enfant handicapé vont être autorisés à débloquer leur épargne",
       "u": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html",
-      "s": "Le Monde"
-     },
-     {
-      "t": "EssilorLuxottica, la vue devant soi",
-      "u": "https://www.lesechos.fr/finance-marches/le-radar-des-marches/essilorluxottica-la-vue-devant-soi-2269615",
-      "s": "Les Echos"
-     },
-     {
-      "t": "ETF : les fonds internationaux éligibles au PEA tiennent leurs promesses",
-      "u": "https://www.lemonde.fr/argent/article/2026/12/26/etf-les-fonds-internationaux-eligibles-au-pea-tiennent-leurs-promesses_6825473_1657007.html",
       "s": "Le Monde"
      }
     ]
@@ -75,6 +75,21 @@
    {
     "t": "Patrimoine et immobilier",
     "l": [
+     {
+      "t": "Abattement de 10 %, revalorisation des pensions, CSG, cumul… Ce qui change pour les retraites au 1er janvier",
+      "u": "https://www.lesechos.fr/patrimoine/retraite/abattement-de-10-revalorisation-des-pensions-csg-cumul-ce-qui-change-pour-les-retraites-au-1er-janvier-2269629",
+      "s": "Les Echos"
+     },
+     {
+      "t": "Près d'un tiers des logements aura un DPE C: au 1er janvier, 300.000 logements sortiront du statut de passoire thermique en raison d'un changement du mode de calcul",
+      "u": "https://www.bfmtv.com/immobilier/renovation-travaux/pres-d-un-tiers-des-logements-aura-un-dpe-c-au-1er-janvier-300-000-logements-sortiront-du-statut-de-passoire-thermique-en-raison-d-un-changement-du-mode-de-calcul_AV-202612290025.html",
+      "s": "BFM Business"
+     },
+     {
+      "t": "Succession : Hériter n’est pas toujours un cadeau",
+      "u": "https://www.leblogpatrimoine.com/strategie/succession-heriter-nest-pas-toujours-un-cadeau.html",
+      "s": "Le Blog Patrimoine"
+     },
      {
       "t": "Assurance-vie : les différentes couches de frais des contrats luxembourgeois",
       "u": "https://www.lesechos.fr/patrimoine/assurance/assurance-vie-les-differentes-couches-de-frais-des-contrats-luxembourgeois-2269367",
@@ -89,21 +104,6 @@
       "t": "Garder de l’argent liquide à la maison pour anticiper une cyberattaque bancaire.",
       "u": "https://www.leblogpatrimoine.com/strategie/garder-de-largent-liquide-a-la-maison-pour-anticiper-une-cyberattaque-bancaire.html",
       "s": "Le Blog Patrimoine"
-     },
-     {
-      "t": "ETF : ces secteurs d'activité qui ont fait le bonheur (et le malheur parfois) des investisseurs",
-      "u": "https://www.lesechos.fr/patrimoine/placement/etf-ces-secteurs-dactivite-qui-ont-fait-le-bonheur-et-le-malheur-parfois-des-investisseurs-2269539",
-      "s": "Les Echos"
-     },
-     {
-      "t": "On ne devient pas riche en gérant son patrimoine !",
-      "u": "https://www.leblogpatrimoine.com/conseil-en-gestion-de-patrimoine/on-ne-devient-pas-riche-en-gerant-son-patrimoine.html",
-      "s": "Le Blog Patrimoine"
-     },
-     {
-      "t": "Donation d'argent : comment bien utiliser la fenêtre de tir fiscale exceptionnelle de 2027 pour vos dons familiaux, même après 80 ans",
-      "u": "https://www.lesechos.fr/patrimoine/impots/donation-dargent-comment-bien-utiliser-la-fenetre-de-tir-fiscale-exceptionnelle-de-2027-pour-vos-dons-familiaux-meme-apres-80-ans-2269485",
-      "s": "Les Echos"
      }
     ]
    },
