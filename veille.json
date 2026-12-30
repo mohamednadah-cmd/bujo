@@ -1,5 +1,180 @@
 [
  {
+  "d": "2026-12-30",
+  "rub": [
+   {
+    "t": "Business et économie",
+    "l": [
+     {
+      "t": "Impôts : série noire pour la « forteresse de Bercy », victime d'une nouvelle cyberattaque d'ampleur",
+      "u": "https://www.lesechos.fr/economie-france/budget-fiscalite/serie-noire-pour-la-forteresse-de-bercy-victime-dune-nouvelle-cyberattaque-2269670",
+      "s": "Les Echos"
+     },
+     {
+      "t": "Cours négatifs, records de prix : la folle année du marché français de l'électricité",
+      "u": "https://www.lesechos.fr/industrie-services/energie-environnement/cours-negatifs-records-de-prix-la-folle-annee-du-marche-francais-de-lelectricite-2269757",
+      "s": "Les Echos"
+     },
+     {
+      "t": "Émission du 29 décembre 2026",
+      "u": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-emission-du-29-decembre-2026_VN-202612290501.html",
+      "s": "BFM Business"
+     },
+     {
+      "t": "Produits africains et fêtes de fin d'année: Sweet Choco, le chocolat de Yaoundé qui séduit jusqu'à la papauté [2/5]",
+      "u": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261228-produits-africains-et-f%C3%AAtes-de-fin-d-ann%C3%A9e-sweet-choco-le-chocolat-de-yaound%C3%A9-qui-s%C3%A9duit-jusqu-%C3%A0-la-papaut%C3%A9-2-5",
+      "s": "RFI"
+     },
+     {
+      "t": "Leboncoin, Vinted : pourquoi l'Urssaf renforce ses contrôles",
+      "u": "https://www.lesechos.fr/economie-france/budget-fiscalite/leboncoin-vinted-pourquoi-lurssaf-renforce-ses-controles-2269751",
+      "s": "Les Echos"
+     },
+     {
+      "t": "Des pieds de Bruce Lee aux vitrines des magasins chics : la saga Onitsuka Tiger, la marque culte d'Asics",
+      "u": "https://www.lesechos.fr/industrie-services/mode-luxe/des-pieds-de-bruce-lee-aux-vitrines-des-magasins-chics-la-saga-onitsuka-tiger-la-marque-culte-dasics-2269666",
+      "s": "Les Echos"
+     }
+    ]
+   },
+   {
+    "t": "Argent et marchés",
+    "l": [
+     {
+      "t": "Décès de Paul Jorion, l'un des rares économistes à avoir prédit la crise des subprimes",
+      "u": "https://www.lesechos.fr/finance-marches/marches-financiers/deces-de-paul-jorion-lun-des-rares-economistes-a-avoir-predit-la-crise-des-subprimes-2269758",
+      "s": "Les Echos"
+     },
+     {
+      "t": "Le surendettement des femmes, reflet de la monoparentalité et de trajectoires professionnelles plus fragiles",
+      "u": "https://www.lemonde.fr/economie/article/2026/12/29/le-surendettement-des-femmes-reflet-de-la-monoparentalite-et-de-trajectoires-professionnelles-plus-fragiles_6826271_3234.html",
+      "s": "Le Monde"
+     },
+     {
+      "t": "Asics, à la vitesse des pointes",
+      "u": "https://www.lesechos.fr/finance-marches/le-radar-des-marches/asics-a-la-vitesse-des-pointes-2269756",
+      "s": "Les Echos"
+     },
+     {
+      "t": "« Apple représente aux yeux des marchés la valeur refuge à l’ère de l’IA, qui charrie autant de promesses que d’inquiétudes »",
+      "u": "https://www.lemonde.fr/idees/article/2026/12/29/apple-represente-aux-yeux-des-marches-la-valeur-refuge-a-l-ere-de-l-ia-qui-charrie-autant-de-promesses-que-d-inquietudes_6826258_3232.html",
+      "s": "Le Monde"
+     },
+     {
+      "t": "Taxes douanières, guerre en Iran, élections américaines, embargo… Les métaux industriels en zone de turbulence",
+      "u": "https://www.lesechos.fr/finance-marches/marches-financiers/taxes-douanieres-guerre-en-iran-elections-americaines-embargo-les-metaux-industriels-ballottes-dans-tous-les-sens-2269753",
+      "s": "Les Echos"
+     },
+     {
+      "t": "ETF : comment investir sans frais de courtage",
+      "u": "https://www.lemonde.fr/argent/article/2026/12/29/etf-comment-investir-sans-frais-de-courtage_6826191_1657007.html",
+      "s": "Le Monde"
+     }
+    ]
+   },
+   {
+    "t": "Patrimoine et immobilier",
+    "l": [
+     {
+      "t": "Abattement de 10 %, revalorisation des pensions, CSG, cumul… Ce qui change pour les retraites au 1er janvier",
+      "u": "https://www.lesechos.fr/patrimoine/retraite/abattement-de-10-revalorisation-des-pensions-csg-cumul-ce-qui-change-pour-les-retraites-au-1er-janvier-2269629",
+      "s": "Les Echos"
+     },
+     {
+      "t": "Les locataires qui ne parviennent plus à payer leur loyer pourront toujours bénéficier d'aides au logement: qu'est-ce qui change au 1er janvier pour les impayés?",
+      "u": "https://www.bfmtv.com/immobilier/location/les-locataires-qui-ne-parviennent-plus-a-payer-leur-loyer-pourront-toujours-beneficier-d-aides-au-logement-qu-est-ce-qui-change-au-1er-janvier-pour-les-impayes_AN-202612290243.html",
+      "s": "BFM Business"
+     },
+     {
+      "t": "Succession : Hériter n’est pas toujours un cadeau",
+      "u": "https://www.leblogpatrimoine.com/strategie/succession-heriter-nest-pas-toujours-un-cadeau.html",
+      "s": "Le Blog Patrimoine"
+     },
+     {
+      "t": "Assurance-vie : les différentes couches de frais des contrats luxembourgeois",
+      "u": "https://www.lesechos.fr/patrimoine/assurance/assurance-vie-les-differentes-couches-de-frais-des-contrats-luxembourgeois-2269367",
+      "s": "Les Echos"
+     },
+     {
+      "t": "Près d'un tiers des logements aura un DPE C: au 1er janvier, 300.000 logements sortiront du statut de passoire thermique en raison d'un changement du mode de calcul",
+      "u": "https://www.bfmtv.com/immobilier/renovation-travaux/pres-d-un-tiers-des-logements-aura-un-dpe-c-au-1er-janvier-300-000-logements-sortiront-du-statut-de-passoire-thermique-en-raison-d-un-changement-du-mode-de-calcul_AV-202612290025.html",
+      "s": "BFM Business"
+     },
+     {
+      "t": "Garder de l’argent liquide à la maison pour anticiper une cyberattaque bancaire.",
+      "u": "https://www.leblogpatrimoine.com/strategie/garder-de-largent-liquide-a-la-maison-pour-anticiper-une-cyberattaque-bancaire.html",
+      "s": "Le Blog Patrimoine"
+     }
+    ]
+   },
+   {
+    "t": "Marchés ouverts, coopération internationale",
+    "l": [
+     {
+      "t": "Accord cadre à bon de commande d’Assistance Technique à la Division Eau et Assainissement dans l’instruction et la supervision des projets au Maroc",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/887228-2026",
+      "s": "AFD, réponse avant le 6 janvier"
+     },
+     {
+      "t": "Programme de résilience urbaine en Afrique (multi-pays) ---------- Partie forfaitaire : Appui-conseil à l’instruction d’une demande de financement auprès du …",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/869348-2026",
+      "s": "AFD, réponse avant le 7 janvier"
+     },
+     {
+      "t": "Fourniture, installation et mise en service d'un système d'éclairage solaire autonome pour cinq terrains sportifs de proximité pour accueillir et garantir la…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/854458-2026",
+      "s": "Expertise France, réponse avant le 11 janvier"
+     },
+     {
+      "t": "Études d'aménagement d'Akula et de Mongala-Kuma (province du Sud-Ubangi, RDC) dans le cadre du projet corac 5-6 : - Lot 1 : Masterplan de la zone portuaire e…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/850818-2026",
+      "s": "Expertise France, réponse avant le 12 janvier"
+     },
+     {
+      "t": "APPUI A L'ELABORATION DU SCHEMA DIRECTEUR DES SYSTEMES D'INFORMATION (SDSI) DE L'AGENCE MAROCAINE DES MEDICAMENTS ET DES PRODUITS DE SANTE (AMMPS), FONDE SUR…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/894112-2026",
+      "s": "Expertise France, réponse avant le 15 janvier"
+     },
+     {
+      "t": "EVENTS et LOGISTICS SUPPORT SERVICES FOR EXPERTISE FRANCE IN PAPUA NEW GUINEA: - Lot 1: Event venues and meeting facilities; - Lot 2: Catering services; - Lo…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/844236-2026",
+      "s": "Expertise France, réponse avant le 15 janvier"
+     },
+     {
+      "t": "Réalisation d'une étude de préfaisabilité à visée décisionnelle du Parc Agro-Industriel de Zongo (Province du Sud-Ubangi, RDC - Corridor n°6), pour le compte…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/907937-2026",
+      "s": "Expertise France, réponse avant le 18 janvier"
+     },
+     {
+      "t": "Étude de préfaisabilité d’un système de gestion des déchets urbains (incluant les déchets verts) pour la ville de San Carlos de Bariloche (Province de Río Ne…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/894383-2026",
+      "s": "AFD, réponse avant le 22 janvier"
+     },
+     {
+      "t": "VERIFICATION POUR LA MISE EN OEUVRE DE L'APPROCHE DU FINANCEMENT BASE SUR LA PERFORMANCE DANS LA PROVINCE DE BUJUMBURA , DEPARTEMENTS COMMUNAUX DE NTAHANGWA,…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/893261-2026",
+      "s": "Expertise France, réponse avant le 22 janvier"
+     },
+     {
+      "t": "SUPPLY, DISTRIBUTION AND INSTALLATION OF EQUIPMENT AND MATERIALS TO IMPROVE WORKPLACE TRAINING ENVIRONMENTS FOR APPRENTICE STUDENTS",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/904553-2026",
+      "s": "Expertise France, réponse avant le 25 janvier"
+     },
+     {
+      "t": "Consulting services for the pre-feasibility study of an Ocean Thermal Energy Conversion (OTEC) pilot project in Barbados",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/883094-2026",
+      "s": "Expertise France, réponse avant le 5 février"
+     },
+     {
+      "t": "Consulting services to support Trinidad & Tobago's national grid for major renewable energy integration",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/885872-2026",
+      "s": "Expertise France, réponse avant le 10 février"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "d": "2026-12-29",
   "rub": [
    {
