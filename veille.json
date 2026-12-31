@@ -1,5 +1,180 @@
 [
  {
+  "d": "2026-12-31",
+  "rub": [
+   {
+    "t": "Business et économie",
+    "l": [
+     {
+      "t": "Budget 2027 : le Conseil constitutionnel valide l'essentiel des textes sauf la « taxe lapin »",
+      "u": "https://www.lesechos.fr/economie-france/budget-fiscalite/budget-2027-le-conseil-constitutionnel-valide-lessentiel-des-textes-2269888",
+      "s": "Les Echos"
+     },
+     {
+      "t": "LVMH profite de la trêve des confiseurs pour boucler deux dossiers clefs",
+      "u": "https://www.lesechos.fr/industrie-services/mode-luxe/lvmh-profite-de-la-treve-des-confiseurs-pour-boucler-deux-dossiers-clefs-2269890",
+      "s": "Les Echos"
+     },
+     {
+      "t": "Pari ETI : Patrice Bégay reçoit Caroline Gaches (Gaches Chimie), Serge Trigano (Oh Baby), Alexandre Farro (Le Trombinoscope), Jacques de Sonis (Fidel Packaging) et Valérie Le Graët (Groupe Le Graët) – 30/12",
+      "u": "https://www.bfmtv.com/economie/replay-emissions/pari-eti/pari-eti-patrice-begay-recoit-caroline-gaches-gaches-chimie-serge-trigano-oh-baby-alexandre-farro-le-trombinoscope-jacques-de-sonis-fidel-packaging-et-valerie-le-graet-groupe-le-graet-30-12_EN-202612310024.html",
+      "s": "BFM Business"
+     },
+     {
+      "t": "En Russie, le caviar rouge, un classique de moins en moins accessible",
+      "u": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261230-en-russie-le-caviar-rouge-un-classique-de-moins-en-moins-accessible",
+      "s": "RFI"
+     },
+     {
+      "t": "Le chômage continue de remonter lentement mais sûrement",
+      "u": "https://www.lesechos.fr/economie-france/social/le-chomage-continue-de-remonter-lentement-mais-surement-2269877",
+      "s": "Les Echos"
+     },
+     {
+      "t": "« Certains de mes propos étaient déplacés » : en pleine tempête autour de Gucci, les excuses du patron de Kering, Luca de Meo",
+      "u": "https://www.lesechos.fr/industrie-services/mode-luxe/certains-de-mes-propos-etaient-deplaces-en-pleine-tempete-les-excuses-du-patron-de-kering-luca-de-meo-2269865",
+      "s": "Les Echos"
+     }
+    ]
+   },
+   {
+    "t": "Argent et marchés",
+    "l": [
+     {
+      "t": "La menace cyber, un filon pour Wall Street",
+      "u": "https://www.lesechos.fr/finance-marches/le-radar-des-marches/la-menace-cyber-un-filon-pour-wall-street-2269887",
+      "s": "Les Echos"
+     },
+     {
+      "t": "Les bons réflexes à avoir en cas de fuite de données",
+      "u": "https://www.lemonde.fr/pixels/article/2026/12/30/les-bons-reflexes-a-avoir-en-cas-de-fuite-de-donnees_6691437_4408997.html",
+      "s": "Le Monde"
+     },
+     {
+      "t": "Frappes à Cuba : ces 61 parieurs un peu trop chanceux soupçonnés de délit d'initié",
+      "u": "https://www.lesechos.fr/finance-marches/marches-financiers/frappes-a-cuba-ces-61-parieurs-un-peu-trop-chanceux-soupconnes-de-delit-dinitie-2269812",
+      "s": "Les Echos"
+     },
+     {
+      "t": "A Aix-les-Bains, l’immobilier résiste en dépit de prix élevés",
+      "u": "https://www.lemonde.fr/economie/article/2026/12/30/a-aix-les-bains-l-immobilier-resiste-en-depit-de-prix-eleves_6826554_3234.html",
+      "s": "Le Monde"
+     },
+     {
+      "t": "« Melodrama », PLK, Werenoi : ce qu'ont écouté les Français en 2026",
+      "u": "https://www.lesechos.fr/finance-marches/marches-financiers/melodrama-plk-werenoi-ce-quont-ecoute-les-francais-en-2026-2269763",
+      "s": "Les Echos"
+     },
+     {
+      "t": "Le surendettement des femmes, reflet de la monoparentalité et de trajectoires professionnelles plus fragiles",
+      "u": "https://www.lemonde.fr/economie/article/2026/12/29/le-surendettement-des-femmes-reflet-de-la-monoparentalite-et-de-trajectoires-professionnelles-plus-fragiles_6826271_3234.html",
+      "s": "Le Monde"
+     }
+    ]
+   },
+   {
+    "t": "Patrimoine et immobilier",
+    "l": [
+     {
+      "t": "Budget 2027 : la nouvelle réforme de la location meublée validée par le Conseil constitutionnel",
+      "u": "https://www.lesechos.fr/patrimoine/immobilier/budget-2027-la-nouvelle-reforme-de-la-location-meublee-validee-par-le-conseil-constitutionnel-2269889",
+      "s": "Les Echos"
+     },
+     {
+      "t": "Un dispositif fiscal, des prêts à taux zéro et une légère baisse des prix immobiliers: pourquoi l'année 2027 pourrait redonner un peu d'air aux acheteurs (malgré des taux à 4% et des négociations parfois difficiles)",
+      "u": "https://www.bfmtv.com/immobilier/une-legere-baisse-des-prix-immobiliers-et-des-avantages-fiscaux-pourquoi-l-annee-2027-pourrait-redonner-un-peu-d-air-aux-acheteurs-malgre-des-taux-a-4-et-des-negociations-parfois-difficiles_AN-202612300323.html",
+      "s": "BFM Business"
+     },
+     {
+      "t": "Gestion de patrimoine : comment prendre les bonnes décisions quand tout peut changer ?",
+      "u": "https://www.leblogpatrimoine.com/conseil-en-gestion-de-patrimoine/gestion-de-patrimoine-comment-prendre-les-bonnes-decisions-quand-tout-peut-changer.html",
+      "s": "Le Blog Patrimoine"
+     },
+     {
+      "t": "Impôts des particuliers et chefs d'entreprise : les bons et mauvais arbitrages pour 2027",
+      "u": "https://www.lesechos.fr/patrimoine/impots/impots-des-particuliers-et-chefs-dentreprise-les-bons-et-mauvais-arbitrages-pour-2027-2269768",
+      "s": "Les Echos"
+     },
+     {
+      "t": "Les locataires qui ne parviennent plus à payer leur loyer pourront toujours bénéficier d'aides au logement: qu'est-ce qui change au 1er janvier pour les impayés?",
+      "u": "https://www.bfmtv.com/immobilier/location/les-locataires-qui-ne-parviennent-plus-a-payer-leur-loyer-pourront-toujours-beneficier-d-aides-au-logement-qu-est-ce-qui-change-au-1er-janvier-pour-les-impayes_AN-202612290243.html",
+      "s": "BFM Business"
+     },
+     {
+      "t": "Succession : Hériter n’est pas toujours un cadeau",
+      "u": "https://www.leblogpatrimoine.com/strategie/succession-heriter-nest-pas-toujours-un-cadeau.html",
+      "s": "Le Blog Patrimoine"
+     }
+    ]
+   },
+   {
+    "t": "Marchés ouverts, coopération internationale",
+    "l": [
+     {
+      "t": "Accord cadre à bon de commande d’Assistance Technique à la Division Eau et Assainissement dans l’instruction et la supervision des projets au Maroc",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/887228-2026",
+      "s": "AFD, réponse avant le 6 janvier"
+     },
+     {
+      "t": "Programme de résilience urbaine en Afrique (multi-pays) ---------- Partie forfaitaire : Appui-conseil à l’instruction d’une demande de financement auprès du …",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/869348-2026",
+      "s": "AFD, réponse avant le 7 janvier"
+     },
+     {
+      "t": "Fourniture, installation et mise en service d'un système d'éclairage solaire autonome pour cinq terrains sportifs de proximité pour accueillir et garantir la…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/854458-2026",
+      "s": "Expertise France, réponse avant le 11 janvier"
+     },
+     {
+      "t": "Études d'aménagement d'Akula et de Mongala-Kuma (province du Sud-Ubangi, RDC) dans le cadre du projet corac 5-6 : - Lot 1 : Masterplan de la zone portuaire e…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/850818-2026",
+      "s": "Expertise France, réponse avant le 12 janvier"
+     },
+     {
+      "t": "APPUI A L'ELABORATION DU SCHEMA DIRECTEUR DES SYSTEMES D'INFORMATION (SDSI) DE L'AGENCE MAROCAINE DES MEDICAMENTS ET DES PRODUITS DE SANTE (AMMPS), FONDE SUR…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/894112-2026",
+      "s": "Expertise France, réponse avant le 15 janvier"
+     },
+     {
+      "t": "EVENTS et LOGISTICS SUPPORT SERVICES FOR EXPERTISE FRANCE IN PAPUA NEW GUINEA: - Lot 1: Event venues and meeting facilities; - Lot 2: Catering services; - Lo…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/844236-2026",
+      "s": "Expertise France, réponse avant le 15 janvier"
+     },
+     {
+      "t": "Réalisation d'une étude de préfaisabilité à visée décisionnelle du Parc Agro-Industriel de Zongo (Province du Sud-Ubangi, RDC - Corridor n°6), pour le compte…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/907937-2026",
+      "s": "Expertise France, réponse avant le 18 janvier"
+     },
+     {
+      "t": "Étude de préfaisabilité d’un système de gestion des déchets urbains (incluant les déchets verts) pour la ville de San Carlos de Bariloche (Province de Río Ne…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/894383-2026",
+      "s": "AFD, réponse avant le 22 janvier"
+     },
+     {
+      "t": "VERIFICATION POUR LA MISE EN OEUVRE DE L'APPROCHE DU FINANCEMENT BASE SUR LA PERFORMANCE DANS LA PROVINCE DE BUJUMBURA , DEPARTEMENTS COMMUNAUX DE NTAHANGWA,…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/893261-2026",
+      "s": "Expertise France, réponse avant le 22 janvier"
+     },
+     {
+      "t": "SUPPLY, DISTRIBUTION AND INSTALLATION OF EQUIPMENT AND MATERIALS TO IMPROVE WORKPLACE TRAINING ENVIRONMENTS FOR APPRENTICE STUDENTS",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/912067-2026",
+      "s": "Expertise France, réponse avant le 25 janvier"
+     },
+     {
+      "t": "Consulting services for the pre-feasibility study of an Ocean Thermal Energy Conversion (OTEC) pilot project in Barbados",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/883094-2026",
+      "s": "Expertise France, réponse avant le 5 février"
+     },
+     {
+      "t": "Consulting services to support Trinidad & Tobago's national grid for major renewable energy integration",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/885872-2026",
+      "s": "Expertise France, réponse avant le 10 février"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "d": "2026-12-30",
   "rub": [
    {
