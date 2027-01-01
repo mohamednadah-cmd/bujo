@@ -1,5 +1,180 @@
 [
  {
+  "d": "2027-01-01",
+  "rub": [
+   {
+    "t": "Business et économie",
+    "l": [
+     {
+      "t": "Cyberattaques : le site des impôts inaccessible, la série noire continue",
+      "u": "https://www.lesechos.fr/economie-france/conjoncture/cyberattaques-le-site-des-impots-inaccessible-la-serie-noire-continue-2269948",
+      "s": "Les Echos"
+     },
+     {
+      "t": "Les laboratoires Cerba vont passer sous le contrôle de leurs créanciers",
+      "u": "https://www.lesechos.fr/industrie-services/pharmacie-sante/les-laboratoires-cerba-vont-passer-sous-le-controle-de-leurs-creanciers-2269991",
+      "s": "Les Echos"
+     },
+     {
+      "t": "\"Je n'ai pas su convaincre qu'il fallait travailler plus longtemps\": Emmanuel Macron défend son bilan mais regrette l'échec des réformes des retraites",
+      "u": "https://www.bfmtv.com/economie/je-n-ai-pas-su-convaincre-qu-il-fallait-travailler-plus-longtemps-emmanuel-macron-defend-son-bilan-mais-regrette-l-echec-des-reformes-des-retraites_AN-202612310474.html",
+      "s": "BFM Business"
+     },
+     {
+      "t": "En Afrique, les investisseurs chinois à l'offensive de la filière avicole",
+      "u": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261231-en-afrique-les-investisseurs-chinois-%C3%A0-l-offensive-de-la-fili%C3%A8re-avicole",
+      "s": "RFI"
+     },
+     {
+      "t": "Suspension des allocations chômage : comment la nouvelle loi anti-fraude va s'appliquer",
+      "u": "https://www.lesechos.fr/economie-france/social/suspension-des-allocations-chomage-comment-la-nouvelle-loi-anti-fraude-va-sappliquer-2269817",
+      "s": "Les Echos"
+     },
+     {
+      "t": "Tempête Eric : de nombreuses perturbations en vue dans les transports pour le Nouvel An",
+      "u": "https://www.lesechos.fr/industrie-services/tourisme-transport/tempete-eric-de-nombreuses-perturbations-en-vue-dans-les-transports-pour-le-jour-de-lan-2269984",
+      "s": "Les Echos"
+     }
+    ]
+   },
+   {
+    "t": "Argent et marchés",
+    "l": [
+     {
+      "t": "De Wall Street à la menace quantique : une année de krach et de premières historiques pour le bitcoin",
+      "u": "https://www.lesechos.fr/finance-marches/marches-financiers/de-wall-street-a-la-menace-quantique-une-annee-de-krach-et-de-premieres-historiques-pour-le-bitcoin-2269990",
+      "s": "Les Echos"
+     },
+     {
+      "t": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
+      "u": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html",
+      "s": "Le Monde"
+     },
+     {
+      "t": "« Les offres vont fleurir avec la flambée des taux » : ces opportunités à saisir pour booster votre épargne sans prendre trop de risques",
+      "u": "https://www.lefigaro.fr/placement/les-offres-vont-fleurir-avec-la-flambee-des-taux-ces-opportunites-a-saisir-pour-booster-votre-epargne-sans-prendre-trop-de-risques-20260918",
+      "s": "Le Figaro"
+     },
+     {
+      "t": "Fusions-acquisitions : pourquoi les grandes entreprises renouent avec les paris démesurés",
+      "u": "https://www.lesechos.fr/finance-marches/ma/fusions-acquisitions-pourquoi-les-grandes-entreprises-renouent-avec-les-paris-demesures-2269967",
+      "s": "Les Echos"
+     },
+     {
+      "t": "Le site des impôts fermé jusqu’au 4 janvier à titre préventif face à la recrudescence de cyberattaques",
+      "u": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaques-le-site-des-impots-ferme-jusqu-au-4-janvier-a-titre-preventif_6826975_4408996.html",
+      "s": "Le Monde"
+     },
+     {
+      "t": "« Cette décision vise clairement la Chine » : le cuivre bondit après l'annonce surprise de Trump d'une taxation à partir du 1er janvier",
+      "u": "https://www.lesechos.fr/finance-marches/marches-financiers/cette-decision-vise-clairement-la-chine-le-cuivre-bondit-apres-lannonce-surprise-de-trump-dune-taxation-a-partir-du-1er-janvier-2269910",
+      "s": "Les Echos"
+     }
+    ]
+   },
+   {
+    "t": "Patrimoine et immobilier",
+    "l": [
+     {
+      "t": "« Compte tenu de la vague de contrôles fiscaux qui s'annonce... » : pourquoi les détenteurs de cryptos non déclarés doivent se signaler sans tarder au guichet de régularisation",
+      "u": "https://www.lesechos.fr/patrimoine/impots/compte-tenu-de-la-vague-de-controles-fiscaux-qui-sannonce-le-guichet-de-regularisation-est-une-vraie-opportunite-pourquoi-les-detenteurs-de-cryptos-non-declares-doivent-se-signaler-sans-tarder-aux-impots-2269896",
+      "s": "Les Echos"
+     },
+     {
+      "t": "Un dispositif fiscal, des prêts à taux zéro et une légère baisse des prix immobiliers: pourquoi l'année 2027 pourrait redonner un peu d'air aux acheteurs (malgré des taux à 4% et des négociations parfois difficiles)",
+      "u": "https://www.bfmtv.com/immobilier/une-legere-baisse-des-prix-immobiliers-et-des-avantages-fiscaux-pourquoi-l-annee-2027-pourrait-redonner-un-peu-d-air-aux-acheteurs-malgre-des-taux-a-4-et-des-negociations-parfois-difficiles_AN-202612300323.html",
+      "s": "BFM Business"
+     },
+     {
+      "t": "A Aix-les-Bains, l’immobilier résiste en dépit de prix élevés",
+      "u": "https://www.lemonde.fr/economie/article/2026/12/30/a-aix-les-bains-l-immobilier-resiste-en-depit-de-prix-eleves_6826554_3234.html",
+      "s": "Le Monde"
+     },
+     {
+      "t": "Gestion de patrimoine : comment prendre les bonnes décisions quand tout peut changer ?",
+      "u": "https://www.leblogpatrimoine.com/conseil-en-gestion-de-patrimoine/gestion-de-patrimoine-comment-prendre-les-bonnes-decisions-quand-tout-peut-changer.html",
+      "s": "Le Blog Patrimoine"
+     },
+     {
+      "t": "Budget 2027 : la nouvelle réforme de la location meublée validée par le Conseil constitutionnel",
+      "u": "https://www.lesechos.fr/patrimoine/immobilier/budget-2027-la-nouvelle-reforme-de-la-location-meublee-validee-par-le-conseil-constitutionnel-2269889",
+      "s": "Les Echos"
+     },
+     {
+      "t": "Les locataires qui ne parviennent plus à payer leur loyer pourront toujours bénéficier d'aides au logement: qu'est-ce qui change au 1er janvier pour les impayés?",
+      "u": "https://www.bfmtv.com/immobilier/location/les-locataires-qui-ne-parviennent-plus-a-payer-leur-loyer-pourront-toujours-beneficier-d-aides-au-logement-qu-est-ce-qui-change-au-1er-janvier-pour-les-impayes_AN-202612290243.html",
+      "s": "BFM Business"
+     }
+    ]
+   },
+   {
+    "t": "Marchés ouverts, coopération internationale",
+    "l": [
+     {
+      "t": "Accord cadre à bon de commande d’Assistance Technique à la Division Eau et Assainissement dans l’instruction et la supervision des projets au Maroc",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/887228-2026",
+      "s": "AFD, réponse avant le 6 janvier"
+     },
+     {
+      "t": "Programme de résilience urbaine en Afrique (multi-pays) ---------- Partie forfaitaire : Appui-conseil à l’instruction d’une demande de financement auprès du …",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/869348-2026",
+      "s": "AFD, réponse avant le 7 janvier"
+     },
+     {
+      "t": "Fourniture, installation et mise en service d'un système d'éclairage solaire autonome pour cinq terrains sportifs de proximité pour accueillir et garantir la…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/854458-2026",
+      "s": "Expertise France, réponse avant le 11 janvier"
+     },
+     {
+      "t": "Études d'aménagement d'Akula et de Mongala-Kuma (province du Sud-Ubangi, RDC) dans le cadre du projet corac 5-6 : - Lot 1 : Masterplan de la zone portuaire e…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/850818-2026",
+      "s": "Expertise France, réponse avant le 12 janvier"
+     },
+     {
+      "t": "APPUI A L'ELABORATION DU SCHEMA DIRECTEUR DES SYSTEMES D'INFORMATION (SDSI) DE L'AGENCE MAROCAINE DES MEDICAMENTS ET DES PRODUITS DE SANTE (AMMPS), FONDE SUR…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/894112-2026",
+      "s": "Expertise France, réponse avant le 15 janvier"
+     },
+     {
+      "t": "EVENTS et LOGISTICS SUPPORT SERVICES FOR EXPERTISE FRANCE IN PAPUA NEW GUINEA: - Lot 1: Event venues and meeting facilities; - Lot 2: Catering services; - Lo…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/844236-2026",
+      "s": "Expertise France, réponse avant le 15 janvier"
+     },
+     {
+      "t": "Réalisation d'une étude de préfaisabilité à visée décisionnelle du Parc Agro-Industriel de Zongo (Province du Sud-Ubangi, RDC - Corridor n°6), pour le compte…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/907937-2026",
+      "s": "Expertise France, réponse avant le 18 janvier"
+     },
+     {
+      "t": "Étude de préfaisabilité d’un système de gestion des déchets urbains (incluant les déchets verts) pour la ville de San Carlos de Bariloche (Province de Río Ne…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/894383-2026",
+      "s": "AFD, réponse avant le 22 janvier"
+     },
+     {
+      "t": "VERIFICATION POUR LA MISE EN OEUVRE DE L'APPROCHE DU FINANCEMENT BASE SUR LA PERFORMANCE DANS LA PROVINCE DE BUJUMBURA , DEPARTEMENTS COMMUNAUX DE NTAHANGWA,…",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/893261-2026",
+      "s": "Expertise France, réponse avant le 22 janvier"
+     },
+     {
+      "t": "SUPPLY, DISTRIBUTION AND INSTALLATION OF EQUIPMENT AND MATERIALS TO IMPROVE WORKPLACE TRAINING ENVIRONMENTS FOR APPRENTICE STUDENTS",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/912067-2026",
+      "s": "Expertise France, réponse avant le 25 janvier"
+     },
+     {
+      "t": "Consulting services for the pre-feasibility study of an Ocean Thermal Energy Conversion (OTEC) pilot project in Barbados",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/883094-2026",
+      "s": "Expertise France, réponse avant le 5 février"
+     },
+     {
+      "t": "Consulting services to support Trinidad & Tobago's national grid for major renewable energy integration",
+      "u": "https://ted.europa.eu/fr/notice/-/detail/885872-2026",
+      "s": "Expertise France, réponse avant le 10 février"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "d": "2026-12-31",
   "rub": [
    {
