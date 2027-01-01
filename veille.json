@@ -16,13 +16,13 @@
       "s": "Les Echos"
      },
      {
-      "t": "\"Je n'ai pas su convaincre qu'il fallait travailler plus longtemps\": Emmanuel Macron défend son bilan mais regrette l'échec des réformes des retraites",
-      "u": "https://www.bfmtv.com/economie/je-n-ai-pas-su-convaincre-qu-il-fallait-travailler-plus-longtemps-emmanuel-macron-defend-son-bilan-mais-regrette-l-echec-des-reformes-des-retraites_AN-202612310474.html",
+      "t": "\"Le Canada a profité des États-Unis pendant de très, très nombreuses années\": Donald Trump impose des droits de douane de 35% sur les voitures canadiennes, Ottawa dénonce des mesures \"totalement injustifiées\" et menace de répliquer",
+      "u": "https://www.bfmtv.com/economie/international/le-canada-a-profite-des-etats-unis-pendant-de-tres-tres-nombreuses-annees-donald-trump-impose-des-droits-de-douane-de-35-sur-les-voitures-canadiennes-ottawa-denonce-des-mesures-totalement-injustifiees-et-menace-de-repliquer_AD-202701010128.html",
       "s": "BFM Business"
      },
      {
-      "t": "En Afrique, les investisseurs chinois à l'offensive de la filière avicole",
-      "u": "https://www.rfi.fr/fr/podcasts/chronique-des-mati%C3%A8res-premi%C3%A8res/20261231-en-afrique-les-investisseurs-chinois-%C3%A0-l-offensive-de-la-fili%C3%A8re-avicole",
+      "t": "Trump exclut l’Afrique du Sud et le Rwanda d’un accord commercial préférentiel avec les États-Unis",
+      "u": "https://www.rfi.fr/fr/%C3%A9conomie/20270101-trump-exclut-l-afrique-du-sud-et-le-rwanda-d-un-accord-commercial-pr%C3%A9f%C3%A9rentiel-avec-les-%C3%A9tats-unis",
       "s": "RFI"
      },
      {
@@ -47,7 +47,7 @@
      },
      {
       "t": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
-      "u": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html",
+      "u": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html",
       "s": "Le Monde"
      },
      {
@@ -61,14 +61,14 @@
       "s": "Les Echos"
      },
      {
-      "t": "Le site des impôts fermé jusqu’au 4 janvier à titre préventif face à la recrudescence de cyberattaques",
-      "u": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaques-le-site-des-impots-ferme-jusqu-au-4-janvier-a-titre-preventif_6826975_4408996.html",
-      "s": "Le Monde"
-     },
-     {
       "t": "« Cette décision vise clairement la Chine » : le cuivre bondit après l'annonce surprise de Trump d'une taxation à partir du 1er janvier",
       "u": "https://www.lesechos.fr/finance-marches/marches-financiers/cette-decision-vise-clairement-la-chine-le-cuivre-bondit-apres-lannonce-surprise-de-trump-dune-taxation-a-partir-du-1er-janvier-2269910",
       "s": "Les Echos"
+     },
+     {
+      "t": "Taxation des indemnités de rupture des contrats de travail : Sébastien Lecornu demande aux impôts de faire « preuve de bienveillance »",
+      "u": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html",
+      "s": "Le Monde"
      }
     ]
    },
@@ -86,11 +86,6 @@
       "s": "BFM Business"
      },
      {
-      "t": "A Aix-les-Bains, l’immobilier résiste en dépit de prix élevés",
-      "u": "https://www.lemonde.fr/economie/article/2026/12/30/a-aix-les-bains-l-immobilier-resiste-en-depit-de-prix-eleves_6826554_3234.html",
-      "s": "Le Monde"
-     },
-     {
       "t": "Gestion de patrimoine : comment prendre les bonnes décisions quand tout peut changer ?",
       "u": "https://www.leblogpatrimoine.com/conseil-en-gestion-de-patrimoine/gestion-de-patrimoine-comment-prendre-les-bonnes-decisions-quand-tout-peut-changer.html",
       "s": "Le Blog Patrimoine"
@@ -104,6 +99,11 @@
       "t": "Les locataires qui ne parviennent plus à payer leur loyer pourront toujours bénéficier d'aides au logement: qu'est-ce qui change au 1er janvier pour les impayés?",
       "u": "https://www.bfmtv.com/immobilier/location/les-locataires-qui-ne-parviennent-plus-a-payer-leur-loyer-pourront-toujours-beneficier-d-aides-au-logement-qu-est-ce-qui-change-au-1er-janvier-pour-les-impayes_AN-202612290243.html",
       "s": "BFM Business"
+     },
+     {
+      "t": "A Aix-les-Bains, l’immobilier résiste en dépit de prix élevés",
+      "u": "https://www.lemonde.fr/economie/article/2026/12/30/a-aix-les-bains-l-immobilier-resiste-en-depit-de-prix-eleves_6826554_3234.html",
+      "s": "Le Monde"
      }
     ]
    },
