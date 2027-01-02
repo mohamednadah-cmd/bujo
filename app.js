@@ -12,10 +12,13 @@ const BASE = () => ({ v: 3, at: 0, items: [], days: {}, mis: [], fin: {}, push: 
 let S = BASE(), idb = null, nuage = null, nuageOk = false, reel = null, ui = { p: 'jour', d: T(), f: 'corps', v: 's', k: P.s.a(T()) }, und = null, tt, hier = T();
 const openDb = () => new Promise((ok, ko) => { const o = indexedDB.open('bujo', 1); o.onupgradeneeded = () => o.result.createObjectStore('kv'); o.onsuccess = () => ok(o.result); o.onerror = () => ko(o.error); setTimeout(() => ko('lent'), 4000); });
 const rd = () => new Promise((ok, ko) => { const r = idb.transaction('kv').objectStore('kv').get('s'); r.onsuccess = () => ok(r.result); r.onerror = () => ko(r.error); });
+/* Un objectif ajouté après coup à la liste de départ rejoint les données déjà saisies, une seule fois */
+const DERNIER = Math.max(0, ...(self.BUJO_PERSO || []).map(x => x.aj || 0));
+function completer(o) { if (!o.items.length || (o.aj || 0) >= DERNIER) return o; for (const x of self.BUJO_PERSO) if ((x.aj || 0) > (o.aj || 0) && !o.items.some(i => i.id === x.id)) { const k = o.items.findIndex(i => i.id === x.apres), [n] = poserListe([x]); o.items.splice(k < 0 ? o.items.length : k + 1, 0, n); } o.aj = DERNIER; return o; }
 /* Reprise des versions précédentes : ce qui a été coché, les commentaires et l'abonnement aux rappels sont gardés */
 const NOMS = { brainhq: 'cerveau', veille: 'revue', epargne: 'placements', soiree: 'couple1', cheche: 'couple2', enf1: 'enfants', enf2: 'enfants', enf3: 'enfants' };
 function reprise(o) {
-  if (!o) return null; if (o.v === 3) return { ...BASE(), ...o };
+  if (!o) return null; if (o.v === 3) return completer({ ...BASE(), ...o });
   const n = { ...BASE(), at: 1, push: o.push || null, fin: o.fin || {}, ancien: { cap: o.cap, vis: o.vis } };
   for (const d in o.days || {}) { const x = o.days[d], v = {}, t = {}; for (const k in x.v || {}) v[NOMS[k] || k] = (v[NOMS[k] || k] || 0) + x.v[k] * (k === 'pompes' ? 100 : 1); if (x.ctx === 't') v.tt = 1; if (x.t && x.t.nuit === 1) v.nuits = 1; for (const k in x.n || {}) t[NOMS[k] || k] = x.n[k]; if (v.missions) { n.mis.push({ id: uid(), t: t.missions || 'Mission', f: d }); delete v.missions; } const y = {}; if (Object.keys(v).length) y.v = v; if (Object.keys(t).length) y.n = t; if (x.note) y.note = x.note; if (Object.keys(y).length) n.days[d] = y; }
   return n;
@@ -195,7 +198,7 @@ setInterval(() => { const t = T(); if (t === hier) return; if (ui.d === hier) ui
 document.addEventListener('visibilitychange', () => { if (!document.hidden) verifPush(); }); matchMedia('(prefers-color-scheme:dark)').addEventListener('change', () => !dlg.open && render());
 (async () => {
   try { idb = await openDb(); const s = reprise(await rd()); if (s) S = s; } catch { idb = null; try { const s = reprise(JSON.parse(localStorage.getItem('bujo'))); if (s) S = s; } catch { } }
-  if (!S.items.length && self.BUJO_PERSO) S.items = poserListe(self.BUJO_PERSO);
+  if (!S.items.length && self.BUJO_PERSO) { S.items = poserListe(self.BUJO_PERSO); S.aj = DERNIER; }
   render(); depuisNuage(); try { navigator.storage?.persist?.().catch(() => { }); } catch { } if (!CLAUDE && 'serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').then(verifPush).catch(() => { });
 })();
 }
