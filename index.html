@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
 <title>Bujo</title>
-<meta name="claude:search" content="Bujo, un bullet journal numérique en français : programme du jour calculé selon des fréquences, tableau de vision par semaine, mois et année, bilans analysés, phrase du jour, veille et questions à une IA. Paysage de montagne en été, tons pastel, marmotte qui grimpe. Habit tracker, suivi d'objectifs, vision board.">
+<meta name="claude:search" content="Bujo, un carnet d'objectifs épuré en français : une citation du jour en grand dans un paysage de montagne, une journée à remplir en quelques appuis, puis un suivi par semaine, mois et année avec compteurs et retards. Habit tracker, bullet journal, suivi d'objectifs.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icones/icone-180.png">
@@ -9,13 +9,12 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Bujo">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="theme-color" content="#a8dcff">
+<meta name="theme-color" content="#dcecfb" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#161d3a" media="(prefers-color-scheme:dark)">
 <link rel="stylesheet" href="style.css">
 </head><body>
-<header id="top"><div class="wrap bar"><h1>Bujo</h1></div></header>
-<div id="cd" role="timer" hidden><div class="wrap"><b></b><p></p></div></div>
-<main class="wrap" id="v"></main>
-<nav aria-label="Rubriques"><div></div></nav>
+<main id="v"></main>
+<nav aria-label="Pages"></nav>
 <div id="toast" role="status" hidden></div>
 <dialog id="dlg" aria-label="Fenêtre"></dialog>
 <script src="citations.js"></script>

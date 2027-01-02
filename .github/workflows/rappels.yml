@@ -1,38 +1,31 @@
-# Lance les rappels. « Run workflow » envoie une notification d'essai puis démarre l'horloge.
+# Deux rappels par jour, à 13 h et 20 h 30. « Run workflow » envoie un essai tout de suite.
 name: Rappels
 on:
   workflow_dispatch:
   schedule:
-    # GitHub déclenche ces horaires avec des heures de retard : ils ne servent qu'à relancer l'horloge si elle s'est arrêtée.
-    - cron: '11 23 * * *'
-    - cron: '41 1 * * *'
-    - cron: '11 4 * * *'
-    - cron: '41 8 * * *'
-    - cron: '11 13 * * *'
+    - cron: '17 * * * *'
 permissions:
   contents: read
   actions: write
+concurrency:
+  group: ${{ github.event_name }}
 jobs:
-  depart:
+  rappel:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 200
     env:
       BUJO_PUSH: ${{ secrets.BUJO_PUSH }}
       GH_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v4
-      - if: github.event_name == 'workflow_dispatch' && env.BUJO_PUSH != ''
-        run: |
-          npm install --no-save --prefix .github web-push@3.6.7
-          node .github/envoi.mjs essai
-      - name: Démarrer l'horloge si elle ne tourne pas
-        run: |
-          if [ -z "$BUJO_PUSH" ]; then echo "Secret BUJO_PUSH absent : rien à démarrer."; exit 0; fi
-          actifs=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/relais.yml/runs?per_page=5" --jq '[.workflow_runs[]|select(.status!="completed")]|length')
-          if [ "$actifs" = "0" ]; then gh workflow run relais.yml -R "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME"; echo "Horloge démarrée."; else echo "Horloge déjà en marche."; fi
+      - if: env.BUJO_PUSH == ''
+        run: echo "Secret BUJO_PUSH absent, rien à envoyer."
+      - if: env.BUJO_PUSH != ''
+        uses: actions/checkout@v4
+      - if: env.BUJO_PUSH != ''
+        run: npm install --no-save --prefix .github web-push@3.6.7 || (sleep 30; npm install --no-save --prefix .github web-push@3.6.7)
+      - if: env.BUJO_PUSH != ''
+        run: node .github/envoi.mjs ${{ github.event_name == 'workflow_dispatch' && 'essai' || '' }}
       # GitHub suspend les tâches planifiées d'un dépôt inactif depuis 60 jours.
       - if: always()
         continue-on-error: true
-        run: |
-          gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/rappels.yml/enable"
-          gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/veille.yml/enable"
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/rappels.yml/enable"

@@ -7,8 +7,8 @@
   "scope": "./",
   "description": "Carnet d'habitudes et d'objectifs",
   "display": "standalone",
-  "background_color": "#f2f8f3",
-  "theme_color": "#a8dcff",
+  "background_color": "#fcfdfb",
+  "theme_color": "#dcecfb",
   "icons": [
     {
       "src": "icones/icone-192.png",
