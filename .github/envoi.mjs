@@ -1,7 +1,7 @@
 // Deux rappels par jour. Le texte est composé sur le téléphone (sw.js) : ici, on n'envoie qu'un signal.
 // GitHub démarre ses tâches avec plusieurs heures de retard : on en programme une par heure,
 // et la première qui arrive dans les trois heures avant un rappel attend l'heure exacte.
-const HEURES = ['13:00', '20:30'], MIN = 60e3; // heure de Paris
+const HEURES = ['16:00', '20:30'], MIN = 60e3; // heure de Paris
 export const AVANT = 180 * MIN, APRES = 60 * MIN;
 const parts = d => Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' }).formatToParts(d).map(x => [x.type, x.value]));
 const decal = d => { const p = parts(d); return Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute, p.second) - Math.floor(d / 1000) * 1000; };

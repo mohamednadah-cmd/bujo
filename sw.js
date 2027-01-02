@@ -1,7 +1,7 @@
 // Bujo : fonctionnement hors ligne et notifications.
 // Le contenu des notifications est composé ici, sur le téléphone : rien de personnel ne passe par le serveur.
 importScripts('citations.js', 'moteur.js');
-const CACHE = 'bujo-v4';
+const CACHE = 'bujo-v5';
 const FICHIERS = ['./', 'style.css', 'police.woff2', 'titre.woff2', 'citations.js', 'moteur.js', 'dessins.js', 'app.js', 'manifest.webmanifest', 'icones/icone-192.png', 'icones/icone-180.png'];
 
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then(c => c.addAll(FICHIERS))); });

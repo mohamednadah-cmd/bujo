@@ -1,4 +1,4 @@
-# Deux rappels par jour, à 13 h et 20 h 30. « Run workflow » envoie un essai tout de suite.
+# Deux rappels par jour, à 16 h et 20 h 30. « Run workflow » envoie un essai tout de suite.
 name: Rappels
 on:
   workflow_dispatch:
